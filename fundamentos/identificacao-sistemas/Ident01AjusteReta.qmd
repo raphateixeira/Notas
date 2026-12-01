@@ -16,20 +16,15 @@ format:
     scrollable: true
     width: 1600
     height: 900
-    footer: " "
     center: false
     code-line-numbers: true
     code-copy: true
     highlight-style: monokai
-    title-slide-attributes:
-      data-background-image: "../../imgs/ufpa-colorido.png"
-      data-background-size: "84px"
-      data-background-position: "top 45px center"
 ---
 
 ## Introdução ao Ajuste de Curvas
 
-**Calibração:** - Sensor de temperatura:  $n$ amostras e gráfico de dispersão:
+**Calibração de um sensor de temperatura:** $n$ amostras e gráfico de dispersão:
 
 
 ```{python}
@@ -300,8 +295,8 @@ A matriz de regressores $\mathbf{A}$ é construída como:
 
 ```{python}
 #| echo: true
-# Matriz de regressão: n linhas e 2 colunas
-A = np.column_stack((np.ones(n), x))
+# Matriz de regressão: n linhas e 2 colunas [x, 1]
+A = np.column_stack((x, np.ones(n)))
 print(A)
 ```
 
@@ -314,16 +309,16 @@ Estimação de parâmetros por mínimos quadrados:
 # Estimativa via Equação Normal: theta = (A'A)^-1 A'y
 theta = np.linalg.inv(A.T @ A) @ A.T @ y
 
-print(f"Intercepto (theta0): {theta[0]:.4f}")
-print(f"Inclinação (theta1): {theta[1]:.4f}")
+print(f"Inclinação (theta1): {theta[0]:.4f}")
+print(f"Intercepto (theta0): {theta[1]:.4f}")
 ```
 
 ---
 
-O grafico comparativo:
+O gráfico comparativo:
+
 ```{python}
 #| echo: false
-import matplotlib.pyplot as plt
 y_pred = A @ theta
 plt.figure(figsize=(8, 6))
 plt.scatter(x, y, color='blue', label='Dados Medidos ($y$)', zorder=2)
@@ -334,20 +329,5 @@ plt.legend()
 plt.grid(True, linestyle=':', alpha=0.6)
 plt.show()
 ```
-
----
-
-## {background-color="#1B365D" text-align="center"}
-
-::: {style="margin-top: 15%; text-align: center; color: #ffffff;"}
-
-![](../../imgs/ufpa-branco.png){width="180px"}
-
-<br>
-
-### **Prof. Dr. Raphael Teixeira**
-Universidade Federal do Pará
-
-:::
 
 {{< include ../../_encerramento.qmd >}}

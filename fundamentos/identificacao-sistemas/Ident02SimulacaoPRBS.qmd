@@ -18,15 +18,10 @@ format:
     scrollable: true
     width: 1600
     height: 900
-    footer: " "
     center: false
     code-line-numbers: true
     code-copy: true
     highlight-style: monokai
-    title-slide-attributes:
-      data-background-image: "../../imgs/ufpa-colorido.png"
-      data-background-size: "84px"
-      data-background-position: "top 45px center"
 ---
 
 ## Da Estática à Dinâmica
@@ -424,21 +419,6 @@ Esta mesma lógica de projeto de PRBS e persistência de excitação aparece em:
 
 - [ControleCC2CC](https://raphateixeira.github.io/ControleCC2CC/) — PRBS aplicado à identificação de uma bancada motor-gerador real.
 - [Projeto-Aeropendulo](https://raphateixeira.github.io/Projeto-Aeropendulo/) — PRBS aplicado à identificação do aeropêndulo.
-- [DeePC — Data-Enabled Predictive Control](https://raphateixeira.github.io/DeePC/Fundamentos/00VisaoGeral.html) (DeePC) — a persistência de excitação reaparece como condição de posto no Lema de Willems, base do controle preditivo direto sobre dados.
-
----
-
-## {text-align="center"}
-
-::: {style="margin-top: 15%; text-align: center;"}
-
-![](../../imgs/LogoUFPA.jpg){width="180px"}
-
-<br>
-
-### **Prof. Dr. Raphael Teixeira**
-Universidade Federal do Pará
-
-:::
+- [DeePC — Excitação persistente e Willems](https://raphateixeira.github.io/DeePC/Fundamentos/03ExcitacaoWillems.html) — a persistência de excitação reaparece como condição de posto no Lema de Willems, base do controle preditivo direto sobre dados.
 
 {{< include ../../_encerramento.qmd >}}

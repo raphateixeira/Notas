@@ -18,15 +18,10 @@ format:
     scrollable: true
     width: 1600
     height: 900
-    footer: " "
     center: false
     code-line-numbers: true
     code-copy: true
     highlight-style: monokai
-    title-slide-attributes:
-      data-background-image: "../../imgs/ufpa-colorido.png"
-      data-background-size: "84px"
-      data-background-position: "top 45px center"
 ---
 
 ## Da Reta ao ARX
@@ -88,7 +83,7 @@ No nosso exemplo (aula 02): $n_a = n_b = 1$, com $a_1=-0{,}7$ e $b_1=1{,}5$.
 \end{tikzpicture}
 ```
 
-$B(q)$ realimenta a entrada; o bloco $-[A(q)-1]$ realimenta a própria saída — a estrutura recursiva que caracteriza um modelo dinâmico.
+$B(q)$ filtra a entrada; o bloco $-[A(q)-1]$ realimenta a própria saída — a estrutura recursiva que caracteriza um modelo dinâmico.
 
 ---
 
@@ -385,20 +380,5 @@ Este mesmo estimador (ARX por mínimos quadrados) aplicado a sistemas reais e ge
 - [Projeto-Aeropendulo](https://raphateixeira.github.io/Projeto-Aeropendulo/) — mesmo estimador aplicado ao aeropêndulo.
 - [Controle MPC-FCS de gerador DFIG](https://raphateixeira.github.io/ConversoresPotencia/DFIG/Presents/03ControleDFIGpFCS.html) (ControleDFIG) — ARX multivariável num sistema trifásico, usado como modelo de predição num MPC.
 - [SINDy](https://raphateixeira.github.io/Notas/controle-dados/SINDy/SINDyNota.html) e [Koopman](https://raphateixeira.github.io/Notas/controle-dados/Koopman/KoopmanNota.html) (DataDrivenControl) — o mesmo estimador de mínimos quadrados, generalizado para dinâmicas não lineares.
-
----
-
-## {text-align="center"}
-
-::: {style="margin-top: 15%; text-align: center;"}
-
-![](../../imgs/LogoUFPA.jpg){width="180px"}
-
-<br>
-
-### **Prof. Dr. Raphael Teixeira**
-Universidade Federal do Pará
-
-:::
 
 {{< include ../../_encerramento.qmd >}}
