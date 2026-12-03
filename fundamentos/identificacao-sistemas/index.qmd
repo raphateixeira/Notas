@@ -26,6 +26,7 @@ sistematizadas aqui. Quando ganhar volume, é promovido a repositório próprio.
 * [Simulação de sistemas e sinais PRBS](Ident02SimulacaoPRBS.qmd)
 * [Modelos ARX por mínimos quadrados](Ident03ARXMinimosQuadrados.qmd)
 * [Identificação de um modelo LIT (notebook)](Ident04IdentificacaoLIT.ipynb)
+* [Modelo Output Error (OE) e comparação com o ARX](Ident05ModeloOE.qmd)
 
 ## Material relacionado
 
