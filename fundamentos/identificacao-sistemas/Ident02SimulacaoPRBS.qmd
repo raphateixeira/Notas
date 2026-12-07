@@ -417,7 +417,7 @@ Por isso a regra prática $T_{bit} \lesssim \tau_{sistema}$: garante energia suf
 
 Esta mesma lógica de projeto de PRBS e persistência de excitação aparece em:
 
-- [ConversoresCCCC — IC CC2CC](https://raphateixeira.github.io/ConversoresCCCC/#cc2cc) — PRBS aplicado à identificação de uma bancada motor-gerador real.
+- [ConversoresCCCC — IC CC2CC](https://linceufpa.github.io/ConversoresCCCC/#cc2cc) — PRBS aplicado à identificação de uma bancada motor-gerador real.
 - [Projeto-Aeropendulo](https://raphateixeira.github.io/Projeto-Aeropendulo/) — PRBS aplicado à identificação do aeropêndulo.
 - [DeePC — Excitação persistente e Willems](https://raphateixeira.github.io/DeePC/Fundamentos/03ExcitacaoWillems.html) — a persistência de excitação reaparece como condição de posto no Lema de Willems, base do controle preditivo direto sobre dados.
 
