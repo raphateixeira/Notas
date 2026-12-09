@@ -67,12 +67,13 @@ Projeto de controladores e identificação de dinâmicas diretamente a partir de
 sem depender de um modelo matemático completo da planta. Cada técnica tem uma nota de referência
 (documento) e apresentações em slides.
 
-* **Panorama** — [A renascença dos dados](controle-dados/ControleBaseadoEmDados/CBD01.qmd) e [a renascença do controle baseado em dados](controle-dados/ControleBaseadoEmDados/CBD02.qmd): como as técnicas se interconectam.
-* **DeePC** (*Data-Enabled Predictive Control*) — tem repositório próprio: [DeePC](https://raphateixeira.github.io/DeePC/) (visão geral, três aulas e a aplicação ao inversor trifásico).
-* **Koopman** (linearização global de sistemas não lineares) — [nota](controle-dados/Koopman/KoopmanNota.qmd) · [introdução: autofunções, DMD e EDMD](controle-dados/Koopman/Koopman01Introducao.qmd) · [EDMD na prática](controle-dados/Koopman/Koopman02EDMDPratica.qmd) · [DMD exato](controle-dados/Koopman/Koopman03DMDAlgoritmo.qmd) · [Koopman-MPC](controle-dados/Koopman/Koopman04KoopmanMPC.qmd).
-* **SINDy** (identificação esparsa de dinâmicas não lineares) — [nota](controle-dados/SINDy/SINDyNota.qmd) · [introdução: formulação, STLSQ e extensões](controle-dados/SINDy/SINDy01Introducao.qmd) · [STLSQ na prática: Lotka–Volterra](controle-dados/SINDy/SINDy02STLSQPratica.qmd).
-* **Aprendizagem por reforço** — [nota](controle-dados/RL/RLNota.qmd) · [introdução: MDPs, Bellman, Q-learning e RL profundo](controle-dados/RL/RL01Introducao.qmd) · [Q-learning × LQR](controle-dados/RL/RL02QLearningControle.qmd).
-* Códigos MATLAB e notebooks de apoio em [`controle-dados/Codigos/`](https://github.com/raphateixeira/Notas/tree/main/controle-dados/Codigos).
+* **Panorama e índice** — [Controle baseado em dados](fundamentos/controle-baseado-dados/index.qmd): [a renascença dos dados](fundamentos/controle-baseado-dados/CBD01.qmd) e [a renascença do controle baseado em dados](fundamentos/controle-baseado-dados/CBD02.qmd).
+* Cada método tem **repositório próprio** (desde 2026-12-08; antes em `controle-dados/`):
+  [DeePC](https://raphateixeira.github.io/DeePC/) ·
+  [Koopman](https://raphateixeira.github.io/Koopman/) ·
+  [DMD e EDMD](https://raphateixeira.github.io/DMD-EDMD/) ·
+  [SINDy](https://raphateixeira.github.io/SINDy/) ·
+  [Aprendizagem por reforço](https://raphateixeira.github.io/RL/).
 
 ## Livros {#livros}
 

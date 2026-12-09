@@ -1,0 +1,34 @@
+---
+title: "Controle Baseado em Dados"
+subtitle: "Fundamentos — panorama e índice dos métodos"
+description: "Projeto de controladores e identificação de dinâmicas a partir de dados: DeePC, Koopman, DMD/EDMD, SINDy e aprendizagem por reforço."
+author: "Raphael Teixeira"
+lang: pt-BR
+---
+
+[⬅ Site principal](https://raphateixeira.github.io) · [⬅ Notas](../../index.qmd)
+
+Controle baseado em dados (*data-driven control*): projetar controladores e identificar dinâmicas
+diretamente a partir de dados experimentais, sem depender de um modelo completo da planta. Cada método
+tem **repositório próprio**, com nota de referência, apresentações e códigos. Até 2026-12-08 este
+material ficava em `Notas/controle-dados/`.
+
+## Panorama
+
+* [Sistemas dinâmicos: a renascença dos dados](CBD01.qmd)
+* [A renascença do controle baseado em dados](CBD02.qmd): como as técnicas se interconectam (direto/indireto × linear/não linear).
+
+## Métodos
+
+| Método | O que é | Repositório |
+|---|---|---|
+| **DeePC** | Controle preditivo direto dos dados (*Data-Enabled Predictive Control*) | [DeePC](https://raphateixeira.github.io/DeePC/) |
+| **Koopman** | Linearização global de sistemas não lineares e Koopman-MPC | [Koopman](https://raphateixeira.github.io/Koopman/) |
+| **DMD e EDMD** | Decomposição em modos dinâmicos e sua extensão: os algoritmos que aproximam o operador de Koopman | [DMD-EDMD](https://raphateixeira.github.io/DMD-EDMD/) |
+| **SINDy** | Identificação esparsa de dinâmicas não lineares | [SINDy](https://raphateixeira.github.io/SINDy/) |
+| **Aprendizagem por reforço** | MDPs, Bellman, Q-learning e comparação com o LQR | [RL](https://raphateixeira.github.io/RL/) |
+
+## Material relacionado
+
+* [Identificação de sistemas](../identificacao-sistemas/index.qmd): base de mínimos quadrados e PRBS usada por todos.
+* [Brunton & Kutz — Data-Driven Science and Engineering](../../leituras/brunton-kutz-data-driven/index.qmd): notas de leitura.

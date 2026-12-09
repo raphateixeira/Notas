@@ -11,11 +11,11 @@ project:
   pre-render: scripts/pre_render.py   # figuras e galeria da coleção TikZ (tikz/_build/)
   render:
     - index.qmd
+    - 404.qmd
     - fundamentos/**/*.qmd
     - fundamentos/**/*.ipynb
     - leituras/**/*.qmd
-    # Controle baseado em dados e Tópicos Especiais (ex-DataDrivenControl, ex-TEControle)
-    - controle-dados/*/*.qmd
+    # Tópicos Especiais (ex-TEControle); controle baseado em dados: fundamentos/controle-baseado-dados + repositórios próprios
     - topicos-controle/*/*.qmd
     # Coleções (ex-TikZ, ex-Manim) e programação (ex-Code)
     - tikz/index.qmd
@@ -60,6 +60,8 @@ website:
             href: fundamentos/controle-digital/index.qmd
           - text: "Conversores de Energia"
             href: fundamentos/conversores-energia/index.qmd
+          - text: "Controle Baseado em Dados"
+            href: fundamentos/controle-baseado-dados/index.qmd
       - text: "Controle baseado em dados"
         href: index.qmd#controle-dados
       - text: "Coleções"

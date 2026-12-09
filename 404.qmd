@@ -1,0 +1,42 @@
+---
+title: "Página não encontrada"
+toc: false
+---
+
+```{=html}
+<script>
+// Notas/controle-dados saiu do Notas em 2026-12-08: cada método ganhou repositório próprio
+// (Koopman, DMD-EDMD, SINDy, RL) e o panorama foi para fundamentos/controle-baseado-dados.
+(function () {
+  var mapa = {
+    "controle-dados/Codigos": "https://github.com/raphateixeira/Koopman/tree/main/Codigos",
+    "controle-dados/ControleBaseadoEmDados/CBD01": "https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/CBD01.html",
+    "controle-dados/ControleBaseadoEmDados/CBD02": "https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/CBD02.html",
+    "controle-dados/Koopman/Koopman01Introducao": "https://raphateixeira.github.io/Koopman/Notas/Koopman01Introducao.html",
+    "controle-dados/Koopman/Koopman02EDMDPratica": "https://raphateixeira.github.io/DMD-EDMD/Notas/DMD02EDMDPratica.html",
+    "controle-dados/Koopman/Koopman03DMDAlgoritmo": "https://raphateixeira.github.io/DMD-EDMD/Notas/DMD01Algoritmo.html",
+    "controle-dados/Koopman/Koopman04KoopmanMPC": "https://raphateixeira.github.io/Koopman/Notas/Koopman02KoopmanMPC.html",
+    "controle-dados/Koopman/KoopmanNota": "https://raphateixeira.github.io/Koopman/Notas/KoopmanNota.html",
+    "controle-dados/RL/RL01Introducao": "https://raphateixeira.github.io/RL/Notas/RL01Introducao.html",
+    "controle-dados/RL/RL02QLearningControle": "https://raphateixeira.github.io/RL/Notas/RL02QLearningControle.html",
+    "controle-dados/RL/RLNota": "https://raphateixeira.github.io/RL/Notas/RLNota.html",
+    "controle-dados/SINDy/SINDy01Introducao": "https://raphateixeira.github.io/SINDy/Notas/SINDy01Introducao.html",
+    "controle-dados/SINDy/SINDy02STLSQPratica": "https://raphateixeira.github.io/SINDy/Notas/SINDy02STLSQPratica.html",
+    "controle-dados/SINDy/SINDyNota": "https://raphateixeira.github.io/SINDy/Notas/SINDyNota.html"
+  };
+  var m = location.pathname.match(/\/Notas\/(controle-dados\/[^.]*?)(?:\.html)?\/?$/);
+  if (m) {
+    var alvo = mapa[m[1]] || mapa[m[1].replace(/\/index$/, "")];
+    location.replace(alvo || "https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/");
+  }
+})();
+</script>
+```
+
+A página procurada não existe ou mudou de endereço.
+
+O material de **controle baseado em dados** foi reorganizado: veja o
+[índice dos métodos](fundamentos/controle-baseado-dados/index.qmd) (DeePC, Koopman, DMD e EDMD, SINDy e
+aprendizagem por reforço).
+
+[← Notas](index.qmd)
