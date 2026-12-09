@@ -378,6 +378,6 @@ Este mesmo estimador (ARX por mínimos quadrados) aplicado a sistemas reais e ge
 
 - [ConversoresCCCC — IC CC2CC](https://linceufpa.github.io/ConversoresCCCC/#cc2cc) — ARX de uma bancada motor-gerador real.
 - [Projeto-Aeropendulo](https://raphateixeira.github.io/Projeto-Aeropendulo/) — mesmo estimador aplicado ao aeropêndulo.
-- [SINDy](https://raphateixeira.github.io/Notas/controle-dados/SINDy/SINDyNota.html) e [Koopman](https://raphateixeira.github.io/Notas/controle-dados/Koopman/KoopmanNota.html) (DataDrivenControl) — o mesmo estimador de mínimos quadrados, generalizado para dinâmicas não lineares.
+- [SINDy](https://raphateixeira.github.io/SINDy/Notas/SINDyNota.html) e [Koopman](https://raphateixeira.github.io/Koopman/Notas/KoopmanNota.html) (DataDrivenControl) — o mesmo estimador de mínimos quadrados, generalizado para dinâmicas não lineares.
 
 {{< include ../../_encerramento.qmd >}}
