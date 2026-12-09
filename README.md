@@ -5,7 +5,7 @@ Notas de fundamentação teórica e de leitura de livros-texto, publicadas em
 [raphateixeira.github.io](https://raphateixeira.github.io), linkado a partir da barra de
 navegação principal (aba **Notas**).
 
-- **Fundamentos** (`fundamentos/`): um tema de estudo por pasta (identificação de sistemas,
+- **Fundamentos** (`fundamentos/`; identificação, controle digital, MPC e resposta em frequência já têm repositório próprio): um tema de estudo por pasta (identificação de sistemas,
   controle preditivo, controle digital, conversores de energia), sistematizado a partir das
   notas dos livros; quando o tema ganha volume, é promovido a repositório próprio.
 - **Livros** (`leituras/`): notas de leitura em slides, **uma pasta por livro**; notas

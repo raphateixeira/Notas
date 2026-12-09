@@ -53,11 +53,13 @@ website:
       - text: "Fundamentos"
         menu:
           - text: "Identificação de Sistemas"
-            href: fundamentos/identificacao-sistemas/index.qmd
+            href: https://raphateixeira.github.io/IdentificacaoSistemas/
           - text: "Controle Preditivo (MPC)"
-            href: fundamentos/controle-mpc/index.qmd
+            href: https://raphateixeira.github.io/ControleMPC/
           - text: "Controle Digital"
-            href: fundamentos/controle-digital/index.qmd
+            href: https://raphateixeira.github.io/ControleDigital/
+          - text: "Resposta em Frequência"
+            href: https://raphateixeira.github.io/RespostaFrequencia/
           - text: "Conversores de Energia"
             href: fundamentos/conversores-energia/index.qmd
           - text: "Controle Baseado em Dados"

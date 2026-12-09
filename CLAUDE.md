@@ -87,10 +87,13 @@ código substanciais vão para o satélite
 ## Fundamentos (temas, não livros)
 
 A seção **Fundamentos** de `index.qmd` mostra cards de tema (sem capa, com selo de estado e
-fontes). Cada tema é uma pasta em `fundamentos/<tema>/` com `index.qmd`, nascida a partir das
-notas de leitura dos livros; quando ganhar volume, é promovida a repositório próprio (e o card
-passa a apontar para ele). Temas atuais: `identificacao-sistemas`, `controle-mpc`,
-`controle-digital`, `conversores-energia`.
+fontes). Cada tema nasce como pasta em `fundamentos/<tema>/` com `index.qmd`, a partir das
+notas de leitura dos livros; quando ganha volume, é promovido a repositório próprio (e o card e o
+menu passam a apontar para o site dele). Em 2026-12-09 saíram para repositórios públicos próprios
+(identificação com histórico; resposta em frequência nunca tinha sido versionada aqui):
+`IdentificacaoSistemas`, `ControleDigital`, `ControleMPC` e `RespostaFrequencia`; o `404.qmd`
+redireciona os endereços antigos `fundamentos/<tema>/...`. Temas que continuam aqui:
+`conversores-energia` e `controle-baseado-dados` (panorama e índice dos métodos).
 
 Ao criar um tema: pasta + `index.qmd` (com `status:`), card em `index.qmd`, item no menu
 **Fundamentos** de `_quarto.yml`. Cite as fontes (pastas de livros) e não escreva conteúdo que

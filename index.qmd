@@ -21,7 +21,7 @@ e as coleções de apoio: figuras TikZ, animações Manim e programação.
 ## Fundamentos {#fundamentos}
 
 Temas sistematizados a partir das notas de leitura dos livros. Cada tema nasce aqui e, quando
-ganha volume, é promovido a repositório próprio.
+ganha volume, é promovido a repositório próprio (os cards marcados levam ao site do tema).
 
 ```{=html}
 <style>
@@ -34,23 +34,29 @@ ganha volume, é promovido a repositório próprio.
   .tema-fontes { margin-top: auto; font-size: .8rem; color: #6A7383; border-top: 1px solid #EEF1F5; padding-top: .5rem; }
 </style>
 <div class="temas-grid">
-<a class="tema-card" href="fundamentos/identificacao-sistemas/index.html">
-  <span class="tema-estado">em construção</span>
+<a class="tema-card" href="https://raphateixeira.github.io/IdentificacaoSistemas/">
+  <span class="tema-estado">repositório próprio</span>
   <h3>Identificação de Sistemas</h3>
-  <p>Modelagem a partir de dados: mínimos quadrados, sinais PRBS, modelos ARX e LIT; extensão para métodos regularizados.</p>
+  <p>Modelagem a partir de dados: mínimos quadrados, sinais PRBS, modelos ARX, OE e LIT; extensão para métodos regularizados.</p>
   <div class="tema-fontes">Fontes: Ljung, Pillonetto et al., Brunton & Kutz</div>
 </a>
-<a class="tema-card" href="fundamentos/controle-mpc/index.html">
-  <span class="tema-estado">em construção</span>
+<a class="tema-card" href="https://raphateixeira.github.io/ControleMPC/">
+  <span class="tema-estado">repositório próprio</span>
   <h3>Controle Preditivo (MPC)</h3>
-  <p>MPC baseado em modelo e MPC direto sobre dados (DeePC), com o exemplo do sistema massa-mola-amortecedor.</p>
+  <p>MPC baseado em modelo: formulação matricial de horizonte finito, com o exemplo do sistema massa-mola-amortecedor.</p>
   <div class="tema-fontes">Fontes: Brunton, Brunton & Kutz</div>
 </a>
-<a class="tema-card" href="fundamentos/controle-digital/index.html">
-  <span class="tema-estado">em construção</span>
+<a class="tema-card" href="https://raphateixeira.github.io/ControleDigital/">
+  <span class="tema-estado">repositório próprio</span>
   <h3>Controle Digital</h3>
-  <p>Discretização, estabilidade e projeto de controladores digitais.</p>
+  <p>Transformada Z, equivalentes discretos e projeto de controladores digitais.</p>
   <div class="tema-fontes">Fontes: Landau & Zito</div>
+</a>
+<a class="tema-card" href="https://raphateixeira.github.io/RespostaFrequencia/">
+  <span class="tema-estado">repositório próprio</span>
+  <h3>Resposta em Frequência</h3>
+  <p>Bode, Nyquist, Nichols, margens e sensibilidade: a base para controle robusto.</p>
+  <div class="tema-fontes">Fontes: Franklin et al., Cruz</div>
 </a>
 <a class="tema-card" href="fundamentos/conversores-energia/index.html">
   <span class="tema-estado">em construção</span>

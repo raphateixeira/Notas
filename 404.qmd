@@ -8,6 +8,19 @@ toc: false
 // Notas/controle-dados saiu do Notas em 2026-12-08: cada método ganhou repositório próprio
 // (Koopman, DMD-EDMD, SINDy, RL) e o panorama foi para fundamentos/controle-baseado-dados.
 (function () {
+    // fundamentos/<tema> saiu do Notas em 2026-12-09: cada tema ganhou repositório próprio.
+    var temas = {
+      "identificacao-sistemas": "https://raphateixeira.github.io/IdentificacaoSistemas/",
+      "controle-mpc": "https://raphateixeira.github.io/ControleMPC/",
+      "controle-digital": "https://raphateixeira.github.io/ControleDigital/",
+      "resposta-frequencia": "https://raphateixeira.github.io/RespostaFrequencia/"
+    };
+    var f = location.pathname.match(/\/Notas\/fundamentos\/([^\/]+)\/?(.*?)(?:\.html)?\/?$/);
+    if (f && temas[f[1]]) {
+      var pag = f[2].replace(/\/$/, "");
+      location.replace(temas[f[1]] + (pag && pag !== "index" ? "Notas/" + pag + ".html" : ""));
+      return;
+    }
   var mapa = {
     "controle-dados/Codigos": "https://github.com/raphateixeira/Koopman/tree/main/Codigos",
     "controle-dados/ControleBaseadoEmDados/CBD01": "https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/CBD01.html",
@@ -38,5 +51,7 @@ A página procurada não existe ou mudou de endereço.
 O material de **controle baseado em dados** foi reorganizado: veja o
 [índice dos métodos](fundamentos/controle-baseado-dados/index.qmd) (DeePC, Koopman, DMD e EDMD, SINDy e
 aprendizagem por reforço).
+
+Os temas de **identificação de sistemas, controle digital, MPC e resposta em frequência** agora têm sites próprios: [Identificação de Sistemas](https://raphateixeira.github.io/IdentificacaoSistemas/) · [Controle Preditivo (MPC)](https://raphateixeira.github.io/ControleMPC/) · [Controle Digital](https://raphateixeira.github.io/ControleDigital/) · [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/).
 
 [← Notas](index.qmd)
