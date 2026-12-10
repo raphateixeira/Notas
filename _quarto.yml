@@ -1,6 +1,6 @@
 # ---------------------------------------------------------------------
 #  Configuração do projeto Quarto — Notas.
-#  Fundamentos (links para o repositório de cada tema de estudo) e notas
+#  Notas
 #  de leitura de livros-texto (uma pasta por livro, com slides e notas complementares).
 #  PDFs de livros NUNCA entram no repositório (ver .gitignore e CLAUDE.md).
 # ---------------------------------------------------------------------
@@ -12,10 +12,8 @@ project:
   render:
     - index.qmd
     - 404.qmd
-    - fundamentos/**/*.qmd
-    - fundamentos/**/*.ipynb
     - leituras/**/*.qmd
-    # Tópicos Especiais (ex-TEControle); controle baseado em dados: fundamentos/controle-baseado-dados + repositórios próprios
+    # Tópicos Especiais (ex-TEControle); controle baseado em dados: repositórios próprios (seção #controle-dados do index)
     - topicos-controle/*/*.qmd
     # Coleções (ex-TikZ, ex-Manim) e programação (ex-Code)
     - tikz/index.qmd
@@ -38,7 +36,7 @@ csl: abnt.csl
 
 website:
   title: "Notas"
-  description: "Notas de fundamentação teórica e de leitura de livros-texto — Prof. Dr. Raphael Teixeira (UFPA-CAMTUC-FEE)"
+  description: "Notas de leitura de livros-texto — Prof. Dr. Raphael Teixeira (UFPA-CAMTUC-FEE)"
   site-url: "https://raphateixeira.github.io/Notas/"
   reader-mode: true
   navbar:
@@ -50,20 +48,6 @@ website:
         href: https://raphateixeira.github.io/index.html
       - text: "Notas"
         href: index.qmd
-      - text: "Fundamentos"
-        menu:
-          - text: "Identificação de Sistemas"
-            href: https://raphateixeira.github.io/IdentificacaoSistemas/
-          - text: "Controle Preditivo (MPC)"
-            href: https://raphateixeira.github.io/ControleMPC/
-          - text: "Controle Digital"
-            href: https://raphateixeira.github.io/ControleDigital/
-          - text: "Resposta em Frequência"
-            href: https://raphateixeira.github.io/RespostaFrequencia/
-          - text: "Conversores de Energia"
-            href: fundamentos/conversores-energia/index.qmd
-          - text: "Controle Baseado em Dados"
-            href: fundamentos/controle-baseado-dados/index.qmd
       - text: "Controle baseado em dados"
         href: index.qmd#controle-dados
       - text: "Coleções"

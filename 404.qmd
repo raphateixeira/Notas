@@ -6,16 +6,18 @@ toc: false
 ```{=html}
 <script>
 // Notas/controle-dados saiu do Notas em 2026-12-08: cada método ganhou repositório próprio
-// (Koopman, DMD-EDMD, SINDy, RL) e o panorama foi para fundamentos/controle-baseado-dados.
+// (Koopman, DMD-EDMD, SINDy, RL); o panorama (CBD01, CBD02) foi apagado em 2026-12-09.
 (function () {
     // fundamentos/<tema> saiu do Notas em 2026-12-09: cada tema ganhou repositório próprio.
     var temas = {
       "identificacao-sistemas": "https://raphateixeira.github.io/IdentificacaoSistemas/",
       "controle-mpc": "https://raphateixeira.github.io/ControleMPC/",
       "controle-digital": "https://raphateixeira.github.io/ControleDigital/",
-      "resposta-frequencia": "https://raphateixeira.github.io/RespostaFrequencia/"
+      "resposta-frequencia": "https://raphateixeira.github.io/RespostaFrequencia/",
+      "conversores-energia": "https://raphateixeira.github.io/ConversoresEnergia/"
     };
     var f = location.pathname.match(/\/Notas\/fundamentos\/([^\/]+)\/?(.*?)(?:\.html)?\/?$/);
+    if (f && f[1] === "controle-baseado-dados") { location.replace("https://raphateixeira.github.io/Notas/#controle-dados"); return; }
     if (f && temas[f[1]]) {
       var pag = f[2].replace(/\/$/, "");
       location.replace(temas[f[1]] + (pag && pag !== "index" ? "Notas/" + pag + ".html" : ""));
@@ -23,8 +25,8 @@ toc: false
     }
   var mapa = {
     "controle-dados/Codigos": "https://github.com/raphateixeira/Koopman/tree/main/Codigos",
-    "controle-dados/ControleBaseadoEmDados/CBD01": "https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/CBD01.html",
-    "controle-dados/ControleBaseadoEmDados/CBD02": "https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/CBD02.html",
+    "controle-dados/ControleBaseadoEmDados/CBD01": "https://raphateixeira.github.io/Notas/#controle-dados",
+    "controle-dados/ControleBaseadoEmDados/CBD02": "https://raphateixeira.github.io/Notas/#controle-dados",
     "controle-dados/Koopman/Koopman01Introducao": "https://raphateixeira.github.io/Koopman/Notas/Koopman01Introducao.html",
     "controle-dados/Koopman/Koopman02EDMDPratica": "https://raphateixeira.github.io/DMD-EDMD/Notas/DMD02EDMDPratica.html",
     "controle-dados/Koopman/Koopman03DMDAlgoritmo": "https://raphateixeira.github.io/DMD-EDMD/Notas/DMD01Algoritmo.html",
@@ -40,7 +42,7 @@ toc: false
   var m = location.pathname.match(/\/Notas\/(controle-dados\/[^.]*?)(?:\.html)?\/?$/);
   if (m) {
     var alvo = mapa[m[1]] || mapa[m[1].replace(/\/index$/, "")];
-    location.replace(alvo || "https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/");
+    location.replace(alvo || "https://raphateixeira.github.io/Notas/#controle-dados");
   }
 })();
 </script>
@@ -49,9 +51,9 @@ toc: false
 A página procurada não existe ou mudou de endereço.
 
 O material de **controle baseado em dados** foi reorganizado: veja o
-[índice dos métodos](fundamentos/controle-baseado-dados/index.qmd) (DeePC, Koopman, DMD e EDMD, SINDy e
+[índice dos métodos](index.qmd#controle-dados) (DeePC, Koopman, DMD e EDMD, SINDy e
 aprendizagem por reforço).
 
-Os temas de **identificação de sistemas, controle digital, MPC e resposta em frequência** agora têm sites próprios: [Identificação de Sistemas](https://raphateixeira.github.io/IdentificacaoSistemas/) · [Controle Preditivo (MPC)](https://raphateixeira.github.io/ControleMPC/) · [Controle Digital](https://raphateixeira.github.io/ControleDigital/) · [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/).
+Os temas de estudo (fundamentos) agora têm sites próprios: [Identificação de Sistemas](https://raphateixeira.github.io/IdentificacaoSistemas/) · [Controle Digital](https://raphateixeira.github.io/ControleDigital/) · [Controle Preditivo (MPC)](https://raphateixeira.github.io/ControleMPC/) · [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/) · [Conversores de Energia](https://raphateixeira.github.io/ConversoresEnergia/).
 
 [← Notas](index.qmd)

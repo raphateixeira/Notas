@@ -1,13 +1,11 @@
 # Notas
 
-Notas de fundamentação teórica e de leitura de livros-texto, publicadas em
+Notas de leitura de livros-texto, publicadas em
 <https://raphateixeira.github.io/Notas/>. Satélite do hub acadêmico
 [raphateixeira.github.io](https://raphateixeira.github.io), linkado a partir da barra de
 navegação principal (aba **Notas**).
 
-- **Fundamentos** (`fundamentos/`; identificação, controle digital, MPC e resposta em frequência já têm repositório próprio): um tema de estudo por pasta (identificação de sistemas,
-  controle preditivo, controle digital, conversores de energia), sistematizado a partir das
-  notas dos livros; quando o tema ganha volume, é promovido a repositório próprio.
+- **Fundamentos**: desde 2026-12-09 cada tema tem repositório próprio — [Identificação de Sistemas](https://raphateixeira.github.io/IdentificacaoSistemas/) · [Controle Digital](https://raphateixeira.github.io/ControleDigital/) · [Controle Preditivo (MPC)](https://raphateixeira.github.io/ControleMPC/) · [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/) · [Conversores de Energia](https://raphateixeira.github.io/ConversoresEnergia/).
 - **Livros** (`leituras/`): notas de leitura em slides, **uma pasta por livro**; notas
   complementares sobre um tema do livro (ex.: MPC em `leituras/brunton-otimizacao/`) ficam
   na mesma pasta.
@@ -18,8 +16,7 @@ navegação principal (aba **Notas**).
 
 ## Estrutura
 
-- `index.qmd` — cards de Fundamentos e de Livros (com capa).
-- `fundamentos/<tema>/` — um tema: `index.qmd` (escopo, fontes, notas) e os slides do tema.
+- `index.qmd` — cards de Livros (com capa), controle baseado em dados e coleções.
 - `leituras/<autor>-<assunto>/` — um livro: `index.qmd` (página do livro) e um `.qmd` revealjs por
   capítulo/aula (`chan-probabilidade/`, `brunton-otimizacao/`, `brunton-kutz-data-driven/`,
   `bishop-deep-learning/`, `strang-linear-algebra/`, `ventura-geometria-diferencial/`,

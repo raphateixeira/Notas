@@ -1,71 +1,23 @@
 ---
 pagetitle: "Notas"
-description: "Fundamentação teórica por tema de estudo e notas de leitura de livros-texto."
+description: "Notas de leitura de livros-texto, controle baseado em dados e coleções de apoio."
 ---
 
 ::: {.rtx-hero}
-[Estudo · Fundamentos, leituras e coleções]{.rtx-eyebrow}
+[Estudo · Leituras e coleções]{.rtx-eyebrow}
 
 # Notas {.unnumbered .unlisted}
 
-Fundamentação teórica por tema de estudo, notas de leitura de livros-texto, controle baseado em dados
-e as coleções de apoio: figuras TikZ, animações Manim e programação.
+Notas de leitura de livros-texto, controle baseado em dados e as coleções de apoio: figuras TikZ,
+animações Manim e programação. Os temas de estudo (fundamentos) têm repositórios próprios:
+[Identificação de Sistemas](https://raphateixeira.github.io/IdentificacaoSistemas/) · [Controle Digital](https://raphateixeira.github.io/ControleDigital/) · [Controle Preditivo (MPC)](https://raphateixeira.github.io/ControleMPC/) · [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/) · [Conversores de Energia](https://raphateixeira.github.io/ConversoresEnergia/).
 
 [Prof. Dr. Raphael Teixeira]{.rtx-meta}
 
 ::: {.rtx-acoes}
-[Fundamentos](#fundamentos){.rtx-btn .rtx-btn-primario} [Controle baseado em dados](#controle-dados){.rtx-btn} [Livros](#livros){.rtx-btn} [Coleções](#colecoes){.rtx-btn} [GitHub](https://github.com/raphateixeira/Notas){.rtx-btn} [Site do professor](https://raphateixeira.github.io){.rtx-btn}
+[Livros](#livros){.rtx-btn .rtx-btn-primario} [Controle baseado em dados](#controle-dados){.rtx-btn} [Coleções](#colecoes){.rtx-btn} [GitHub](https://github.com/raphateixeira/Notas){.rtx-btn} [Site do professor](https://raphateixeira.github.io){.rtx-btn}
 :::
 :::
-
-## Fundamentos {#fundamentos}
-
-Temas sistematizados a partir das notas de leitura dos livros. Cada tema nasce aqui e, quando
-ganha volume, é promovido a repositório próprio (os cards marcados levam ao site do tema).
-
-```{=html}
-<style>
-  .temas-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; margin: 1.5rem 0; }
-  .tema-card { display: flex; flex-direction: column; border: 1px solid #E1E6EE; border-radius: 10px; padding: 1rem 1.1rem; text-decoration: none !important; color: inherit !important; background: #fff; transition: box-shadow .15s ease, transform .15s ease; }
-  .tema-card:hover { border-color: #002C6F; box-shadow: 0 6px 18px rgba(0,44,111,.10); transform: translateY(-2px); }
-  .tema-card h3 { font-family: 'Source Serif 4', Georgia, serif !important; font-weight: 600 !important; font-size: 1.2rem; margin: .4rem 0 .4rem; color: #002C6F; border: 0; padding: 0; }
-  .tema-card p { font-size: .92rem; color: #4A5261; margin: 0 0 .7rem; line-height: 1.35; }
-  .tema-estado { align-self: flex-start; font-size: .68rem; text-transform: uppercase; letter-spacing: .05em; font-weight: 700; color: #9E0020; background: #FCEBEE; border-radius: 999px; padding: .1rem .55rem; }
-  .tema-fontes { margin-top: auto; font-size: .8rem; color: #6A7383; border-top: 1px solid #EEF1F5; padding-top: .5rem; }
-</style>
-<div class="temas-grid">
-<a class="tema-card" href="https://raphateixeira.github.io/IdentificacaoSistemas/">
-  <span class="tema-estado">repositório próprio</span>
-  <h3>Identificação de Sistemas</h3>
-  <p>Modelagem a partir de dados: mínimos quadrados, sinais PRBS, modelos ARX, OE e LIT; extensão para métodos regularizados.</p>
-  <div class="tema-fontes">Fontes: Ljung, Pillonetto et al., Brunton & Kutz</div>
-</a>
-<a class="tema-card" href="https://raphateixeira.github.io/ControleMPC/">
-  <span class="tema-estado">repositório próprio</span>
-  <h3>Controle Preditivo (MPC)</h3>
-  <p>MPC baseado em modelo: formulação matricial de horizonte finito, com o exemplo do sistema massa-mola-amortecedor.</p>
-  <div class="tema-fontes">Fontes: Brunton, Brunton & Kutz</div>
-</a>
-<a class="tema-card" href="https://raphateixeira.github.io/ControleDigital/">
-  <span class="tema-estado">repositório próprio</span>
-  <h3>Controle Digital</h3>
-  <p>Transformada Z, equivalentes discretos e projeto de controladores digitais.</p>
-  <div class="tema-fontes">Fontes: Landau & Zito</div>
-</a>
-<a class="tema-card" href="https://raphateixeira.github.io/RespostaFrequencia/">
-  <span class="tema-estado">repositório próprio</span>
-  <h3>Resposta em Frequência</h3>
-  <p>Bode, Nyquist, Nichols, margens e sensibilidade: a base para controle robusto.</p>
-  <div class="tema-fontes">Fontes: Franklin et al., Cruz</div>
-</a>
-<a class="tema-card" href="fundamentos/conversores-energia/index.html">
-  <span class="tema-estado">em construção</span>
-  <h3>Conversores de Energia</h3>
-  <p>Conversores estáticos CC-CC e CC-CA: modelagem, dispositivos e controle.</p>
-  <div class="tema-fontes">Fontes: Komurcugil et al.</div>
-</a>
-</div>
-```
 
 ## Controle baseado em dados {#controle-dados}
 
@@ -73,7 +25,6 @@ Projeto de controladores e identificação de dinâmicas diretamente a partir de
 sem depender de um modelo matemático completo da planta. Cada técnica tem uma nota de referência
 (documento) e apresentações em slides.
 
-* **Panorama e índice** — [Controle baseado em dados](fundamentos/controle-baseado-dados/index.qmd): [a renascença dos dados](fundamentos/controle-baseado-dados/CBD01.qmd) e [a renascença do controle baseado em dados](fundamentos/controle-baseado-dados/CBD02.qmd).
 * Cada método tem **repositório próprio** (desde 2026-12-08; antes em `controle-dados/`):
   [DeePC](https://raphateixeira.github.io/DeePC/) ·
   [Koopman](https://raphateixeira.github.io/Koopman/) ·

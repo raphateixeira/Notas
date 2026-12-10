@@ -11,9 +11,8 @@ navegação principal. Formato canônico: Quarto (`quarto render`, `execute.free
 Tema visual: `TemaRTx.scss` (idêntico ao usado por TikZ, Manim, DeepLearning,
 MetodosNumericos, ControleEstados, DataDrivenControl — não inventar paleta própria).
 
-Tem dois tipos de conteúdo: **Fundamentos** (`fundamentos/<tema>/`, temas gestados aqui e
-promovidos a repositório próprio quando ganharem volume) e **Livros** (`leituras/<livro>/`,
-uma pasta por livro, com slides e notas complementares). A pasta pública dos livros chama-se
+O conteúdo principal são os **Livros** (`leituras/<livro>/`, uma pasta por livro, com slides e
+notas complementares). A pasta pública dos livros chama-se
 `leituras/` (e não `livros/`) porque `Livros/` guarda os PDFs locais e, no macOS, os dois
 nomes colidiriam.
 
@@ -84,17 +83,13 @@ Notas conceituais de Deep Learning ficam aqui (`bishop-deep-learning/`); impleme
 código substanciais vão para o satélite
 [DeepLearning](https://raphateixeira.github.io/Ensino/#aprendizagem-maquina).
 
-## Fundamentos (temas, não livros)
+## Fundamentos: fora do Notas (desde 2026-12-09)
 
-A seção **Fundamentos** de `index.qmd` mostra cards de tema (sem capa, com selo de estado e
-fontes). Cada tema nasce como pasta em `fundamentos/<tema>/` com `index.qmd`, a partir das
-notas de leitura dos livros; quando ganha volume, é promovido a repositório próprio (e o card e o
-menu passam a apontar para o site dele). Em 2026-12-09 saíram para repositórios públicos próprios
-(identificação com histórico; resposta em frequência nunca tinha sido versionada aqui):
-`IdentificacaoSistemas`, `ControleDigital`, `ControleMPC` e `RespostaFrequencia`; o `404.qmd`
-redireciona os endereços antigos `fundamentos/<tema>/...`. Temas que continuam aqui:
-`conversores-energia` e `controle-baseado-dados` (panorama e índice dos métodos).
+Não existe mais `fundamentos/`. Cada tema de estudo tem repositório público próprio, com site:
+`IdentificacaoSistemas`, `ControleDigital`, `ControleMPC`, `RespostaFrequencia` e `ConversoresEnergia`
+(decks em `Notas/`, página na raiz). O panorama de controle baseado em dados (`CBD01`, `CBD02`) foi
+apagado: o índice dos métodos é a seção `#controle-dados` do `index.qmd`. O `404.qmd` redireciona os
+endereços antigos `fundamentos/<tema>/...`.
 
-Ao criar um tema: pasta + `index.qmd` (com `status:`), card em `index.qmd`, item no menu
-**Fundamentos** de `_quarto.yml`. Cite as fontes (pastas de livros) e não escreva conteúdo que
-não foi lido.
+Tema novo de estudo = repositório novo, não pasta aqui. Notas de leitura de livros continuam aqui e são as
+fontes dos temas (os repositórios dos temas linkam `https://raphateixeira.github.io/Notas/leituras/...`).

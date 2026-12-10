@@ -22,7 +22,6 @@ tikz/_build/
 # Manim: saídas de renderização
 manim/media/
 # Controle baseado em dados: PDFs de referência (direitos autorais), ambiente local
-fundamentos/controle-baseado-dados/Refs/
 _environment.local
 /_*.local
 # Programação (ex-Code)
